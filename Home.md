@@ -1,1 +1,1 @@
-Welcome to the Boring_Countdown_Clock wiki!
+# Welcome to the Boring_Countdown_Clock wiki!
